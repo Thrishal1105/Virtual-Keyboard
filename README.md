@@ -54,8 +54,3 @@ python gesture_virtual_keyboard.py
 - To change the keyboard layout or add/remove keys, edit the `KEYS` variable in `gesture_virtual_keyboard.py`.
 - You can adjust window and key sizes by modifying `WINDOW_WIDTH`, `WINDOW_HEIGHT`, `KEY_WIDTH`, and `KEY_HEIGHT`.
 
-## License
-
-MIT License
-
-## Credits
